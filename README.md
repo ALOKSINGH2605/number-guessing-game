@@ -1,5 +1,5 @@
-# number-guessing-game
-my first python project
+
+
 # Number Guessing Game
 
 A simple Python Number Guessing Game.
